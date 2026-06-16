@@ -7,7 +7,7 @@ function App() {
 
       {/* NAVBAR */}
       <nav>
-        <h2>Akanksha.dev</h2>
+        <h2>Akanksha dubey</h2>
 
         <div>
           <a href="#home">Home</a>
