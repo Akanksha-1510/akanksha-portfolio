@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/akanksha-portfolio/static/css/main.c29e9bd6.css",
-    "main.js": "/akanksha-portfolio/static/js/main.73472157.js",
+    "main.js": "/akanksha-portfolio/static/js/main.013515c1.js",
     "static/js/453.a7d99afe.chunk.js": "/akanksha-portfolio/static/js/453.a7d99afe.chunk.js",
     "index.html": "/akanksha-portfolio/index.html",
     "main.c29e9bd6.css.map": "/akanksha-portfolio/static/css/main.c29e9bd6.css.map",
-    "main.73472157.js.map": "/akanksha-portfolio/static/js/main.73472157.js.map",
+    "main.013515c1.js.map": "/akanksha-portfolio/static/js/main.013515c1.js.map",
     "453.a7d99afe.chunk.js.map": "/akanksha-portfolio/static/js/453.a7d99afe.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.c29e9bd6.css",
-    "static/js/main.73472157.js"
+    "static/js/main.013515c1.js"
   ]
 }
